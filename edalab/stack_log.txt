@@ -1,0 +1,50 @@
+Enter initial stack size: 
+5
+Choice: 
+1
+Enter value to push: 
+fee
+Action: Pushed fee
+Choice: 
+1
+Enter value to push: 
+3
+Action: Pushed 3
+Choice: 
+1
+Enter value to push: 
+efv3
+Action: Pushed efv3
+Choice: 
+3
+Action: Displayed stack: [ efv3, 3, fee ]
+Choice: 
+2
+Action: Popped efv3
+Choice: 
+3
+Action: Displayed stack: [ 3, fee ]
+Choice: 
+4
+Action: Program exiting...
+Enter initial stack size: 
+3
+Choice: 
+1
+Enter value to push: 
+erf
+Pushed erf
+Choice: 
+2
+Popped erf
+Choice: 
+1
+Enter value to push: 
+erf3
+Pushed erf3
+Choice: 
+3
+Displayed stack: [ erf3 ]
+Choice: 
+4
+exit ...
